@@ -25,7 +25,7 @@ Progress: levels 0-14 done. Updated: 23 Dec 2026.
 | 16    | Port scanning a range, then finding which service speaks TLS      | nmap(range) , openssl s_client     |
 | 17    | Comparing two similar files                                       | diff                               |
 | 18    | Running a command over SSH when the login shell is blocked        | ssh , "command"                    |
-| 19    | SetUID binaries: running a program with its owner's privileges    | ls -l`, `./binary command`         |
+| 19    | SetUID binaries: running a program with its owner's privileges    | ls -l , "./binary command"`        |
 | 20    | Setting up a listener, then having a SetUID program connect to it | `nc -l -p PORT`, `&`, `jobs`, `fg` |
 
 ## Things that confused me
